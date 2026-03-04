@@ -5,6 +5,9 @@
 ![Solana](https://img.shields.io/badge/Solana-Dominating-9945FF?style=for-the-badge&logo=solana)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Strict-blue?style=for-the-badge&logo=typescript)
 ![Anchor](https://img.shields.io/badge/Anchor-Framework-orange?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+---
 
 ## 🌟 Key Features
 
@@ -18,7 +21,7 @@
 
 -   **Blockchain**: Solana (Smart Contracts via Anchor Framework)
 -   **Frontend**: React (Vite), TypeScript
--   **Styling**: Tailwind CSS (v4), Framer Motion
+-   **Styling**: Vanilla CSS, Framer Motion
 -   **Wallet Integration**: Solana Wallet Adapter
 
 ## 🚀 Getting Started
@@ -33,7 +36,7 @@
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/princepal9120/solballot.git
+    git clone https://github.com/vansh007/solballot.git
     cd solballot
     ```
 
@@ -55,6 +58,13 @@
     -   `src/components/`: UI Components (Vote, Proposal, etc.)
     -   `src/layout/`: App Shell and Navigation
     -   `src/idl/`: Interface Definition Language for the program
+-   `tests/`: Integration tests for the Solana program
+
+## 👤 Author
+
+**Developed with ❤️ by Vansh Mundhra**
+-   **Email**: [vanshmundhra10may@gmail.com](mailto:vanshmundhra10may@gmail.com)
+-   **GitHub**: [@vansh007](https://github.com/vansh007)
 
 ## 📜 License
 
